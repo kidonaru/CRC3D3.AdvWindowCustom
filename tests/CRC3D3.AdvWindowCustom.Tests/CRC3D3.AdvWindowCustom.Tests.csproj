@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 本体 DLL の Unity 依存を持ち込まないよう、純粋な計算部分をソース直リンクする。 -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="../../src/Window/FieldCursorRule.cs" Link="Linked/FieldCursorRule.cs" />
+    <Compile Include="../../src/Window/HotkeyInputRule.cs" Link="Linked/HotkeyInputRule.cs" />
+    <Compile Include="../../src/Window/WindowPressTracker.cs" Link="Linked/WindowPressTracker.cs" />
+    <Compile Include="../../src/Window/InputBlockRule.cs" Link="Linked/InputBlockRule.cs" />
+    <Compile Include="../../src/Window/PendingConfigSave.cs" Link="Linked/PendingConfigSave.cs" />
+    <Compile Include="../../src/Window/FontFileList.cs" Link="Linked/FontFileList.cs" />
+    <Compile Include="../../src/Window/SettingsLayout.cs" Link="Linked/SettingsLayout.cs" />
+    <Compile Include="../../src/ShadowRule.cs" Link="Linked/ShadowRule.cs" />
+  </ItemGroup>
+
+</Project>
