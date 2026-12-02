@@ -21,3 +21,5 @@ $RequiredPaths = @(
     'fonts\SourceHanSansJP-Regular.otf',
     'fonts\SourceHanSansJP-LICENSE.txt'
 )
+# Release Note から張るドキュメントサイトのページ
+$DocsUrl = 'https://kidonaru.github.io/CRC3D3.Docs/plugins/adv-window-custom'
